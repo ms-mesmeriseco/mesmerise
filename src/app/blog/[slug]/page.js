@@ -350,7 +350,7 @@ export default async function BlogPost({ params }) {
 
   return (
     <>
-      <div className="flex flex-col items-center min-h-screen gap-0 pb-32">
+      <div className="flex flex-col items-center min-h-screen gap-0 pb-24">
         <main className="flex flex-col md:flex-row md:gap-6 w-full mx-auto">
           {h3Anchors.length > 0 && (
             <aside
@@ -457,8 +457,8 @@ export default async function BlogPost({ params }) {
         </main>
       </div>
 
-      <h6 className="pt-12">Learn more</h6>
-      <div className="pt-4 pb-32 border-t border-[var(--mesm-grey-dk)]">
+      <h6 className="pt-6">Learn more</h6>
+      <div className="pt-4 pb-4 border-t border-[var(--mesm-grey-dk)]">
         <BlogRail />
       </div>
       <BlogProgressBar
